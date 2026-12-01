@@ -7,6 +7,7 @@ import { Services } from "@/components/site/Services";
 import { Process } from "@/components/site/Process";
 import { AIAgent } from "@/components/site/AIAgent";
 import { Pricing } from "@/components/site/Pricing";
+import { AutomatePro } from "@/components/site/AutomatePro";
 import { FAQ } from "@/components/site/FAQ";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
@@ -84,6 +85,7 @@ function Index() {
         <Process />
         <AIAgent />
         <Pricing />
+        <AutomatePro />
         <FAQ />
         <Contact />
       </main>

@@ -40,4 +40,7 @@ export const CTA = {
   enterpriseDiagnostic: whatsappLink(
     "Olá, vi o guia de implementação de IA para empresas em Angola no site da Agentes Digital e gostava de pedir um diagnóstico.",
   ),
+  automatePro: whatsappLink(
+    "Olá, vi o Automate Pro no site da Agentes Digital. Já tenho um website e gostaria de adicionar inteligência ao atendimento e agendamento.",
+  ),
 };

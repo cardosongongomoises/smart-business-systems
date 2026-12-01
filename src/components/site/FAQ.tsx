@@ -54,7 +54,7 @@ export function FAQ() {
     >
       <div className="mx-auto w-full max-w-[1200px] px-4 sm:px-8">
         <Reveal>
-          <p className="lume-eyebrow text-[#D9531C]">07 · Dúvidas frequentes</p>
+          <p className="lume-eyebrow text-[#D9531C]">08 · Dúvidas frequentes</p>
           <h2 className="mt-3 font-heading text-3xl sm:text-4xl font-extrabold text-[#101D35] tracking-[-0.02em] text-balance">
             Respostas diretas às dúvidas mais comuns
           </h2>

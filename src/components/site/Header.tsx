@@ -6,6 +6,7 @@ const links = [
   { href: "/#problema", label: "O problema" },
   { href: "/#como-funciona", label: "Como funciona" },
   { href: "/#investimento", label: "Investimento" },
+  { href: "/#automate-pro", label: "Automate Pro" },
   { href: "/#faq", label: "Dúvidas" },
 ];
 
@@ -56,8 +57,11 @@ export function Header() {
           </span>
         </a>
 
-        {/* Zone 2: 4 Concise Single-line Navigation Links */}
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Navegação principal">
+        {/* Zone 2: Concise Single-line Navigation Links */}
+        <nav
+          className="hidden items-center gap-6 xl:gap-8 lg:flex"
+          aria-label="Navegação principal"
+        >
           {links.map((l) => (
             <a
               key={l.href}

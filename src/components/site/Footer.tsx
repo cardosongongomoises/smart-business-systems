@@ -92,6 +92,14 @@ export function Footer() {
               </li>
               <li>
                 <a
+                  href="/#automate-pro"
+                  className="text-[#B8C0D0] transition-colors hover:text-[#F36B32]"
+                >
+                  Automate Pro
+                </a>
+              </li>
+              <li>
+                <a
                   href="/#demonstracao-final"
                   className="text-[#B8C0D0] transition-colors hover:text-[#F36B32]"
                 >
